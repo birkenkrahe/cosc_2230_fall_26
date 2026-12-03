@@ -25,3 +25,4 @@ reveal.js
 # ignore Jupyter checkpoints
 .ipynb_checkpoints/
 *.deb
+.DS_Store
